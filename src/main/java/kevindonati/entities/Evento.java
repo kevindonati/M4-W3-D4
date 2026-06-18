@@ -1,12 +1,14 @@
 package kevindonati.entities;
 
 import jakarta.persistence.*;
+import kevindonati.entities.Enum.EventoType;
 
 import java.time.LocalDate;
 import java.util.List;
 
 @Entity
 @Table(name = "eventi")
+@Inheritance(strategy = InheritanceType.JOINED)
 public class Evento {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

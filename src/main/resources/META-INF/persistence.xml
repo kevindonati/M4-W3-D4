@@ -7,6 +7,9 @@
         <class>kevindonati.entities.Location</class>
         <class>kevindonati.entities.Partecipazione</class>
         <class>kevindonati.entities.Persona</class>
+        <class>kevindonati.entities.PartitaDiCalcio</class>
+        <class>kevindonati.entities.GaraDiAtletica</class>
+        <class>kevindonati.entities.Concerto</class>
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/gestioneeventi"/>
             <property name="jakarta.persistence.jdbc.user" value="postgres"/>

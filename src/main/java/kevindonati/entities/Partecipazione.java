@@ -1,6 +1,7 @@
 package kevindonati.entities;
 
 import jakarta.persistence.*;
+import kevindonati.entities.Enum.Stato;
 
 @Entity
 @Table(name = "Partecipazioni")

@@ -1,6 +1,7 @@
 package kevindonati.entities;
 
 import jakarta.persistence.*;
+import kevindonati.entities.Enum.Sesso;
 
 import java.time.LocalDate;
 import java.util.List;

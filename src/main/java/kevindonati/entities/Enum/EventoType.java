@@ -1,4 +1,4 @@
-package kevindonati.entities;
+package kevindonati.entities.Enum;
 
 public enum EventoType {
     PUBBLICO, PRIVATO
